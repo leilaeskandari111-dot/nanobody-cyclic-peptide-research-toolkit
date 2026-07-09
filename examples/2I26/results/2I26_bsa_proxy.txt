@@ -1,0 +1,5 @@
+contact_pairs: 37
+interface_residues_chain_a: 6
+interface_residues_chain_b: 22
+bsa_proxy_score: 65
+note: Proxy only; use PISA, FreeSASA, or ChimeraX for real BSA.

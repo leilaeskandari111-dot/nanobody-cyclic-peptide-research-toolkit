@@ -1,0 +1,8 @@
+open examples/4U3X/original/4U3X_for_PISA.pdb
+cartoon
+color /A cornflower blue
+color /B orange
+select /A & /B around 5
+style sel stick
+view
+save interface_view.png width 1600 height 1200

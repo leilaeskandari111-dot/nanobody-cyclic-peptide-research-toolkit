@@ -1,0 +1,8 @@
+open examples/1MEL/original/1MEL_CDR3_99_109_full_antigen.pdb
+cartoon
+color /A cornflower blue
+color /L orange
+select /A & /L around 5
+style sel stick
+view
+save interface_view.png width 1600 height 1200

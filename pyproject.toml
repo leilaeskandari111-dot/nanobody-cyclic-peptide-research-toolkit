@@ -1,0 +1,9 @@
+[project]
+name = "nanobody-cyclic-peptide-research-toolkit"
+version = "2.0.0"
+description = "A research-style Python toolkit for nanobody-derived cyclic peptide design and structural interaction analysis"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

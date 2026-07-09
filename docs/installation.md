@@ -1,0 +1,1 @@
+# Installation\n\n```bash\npython -m pip install -e .\n```\n

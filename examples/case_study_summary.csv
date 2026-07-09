@@ -1,0 +1,4 @@
+case,structure_file,chains,cdr3_region,cdr3_sequence,target_chain,interface_contacts_5A,bsa_proxy
+1MEL,1MEL_CDR3_99_109_full_antigen.pdb,"A, L",A:99-109,DSTIYASYYEC,L,47,78
+2I26,2I26_CDR3_88_93_full_antigen.pdb,"L, N",N:88-93,RYGSYD,L,37,65
+4U3X,4U3X_for_PISA.pdb,"A, B",A:87-96,NA,B,47,77

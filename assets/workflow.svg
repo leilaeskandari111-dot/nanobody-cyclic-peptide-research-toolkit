@@ -1,0 +1,11 @@
+<svg width="850" height="160" xmlns="http://www.w3.org/2000/svg">
+<rect width="850" height="160" fill="#f8fafc"/>
+<text x="425" y="30" text-anchor="middle" font-family="Arial" font-size="20">Nanobody Cyclic Peptide Design Workflow</text>
+<g font-family="Arial" font-size="13" text-anchor="middle">
+<rect x="25" y="70" width="120" height="45" rx="10" fill="white" stroke="#2563eb" stroke-width="2"/><text x="85" y="98">Structure</text>
+<rect x="185" y="70" width="120" height="45" rx="10" fill="white" stroke="#2563eb" stroke-width="2"/><text x="245" y="98">CDR3</text>
+<rect x="345" y="70" width="120" height="45" rx="10" fill="white" stroke="#2563eb" stroke-width="2"/><text x="405" y="98">Interface</text>
+<rect x="505" y="70" width="120" height="45" rx="10" fill="white" stroke="#2563eb" stroke-width="2"/><text x="565" y="98">Candidate</text>
+<rect x="665" y="70" width="120" height="45" rx="10" fill="white" stroke="#2563eb" stroke-width="2"/><text x="725" y="98">Report</text>
+</g>
+</svg>

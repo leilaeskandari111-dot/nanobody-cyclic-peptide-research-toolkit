@@ -1,0 +1,8 @@
+open examples/2I26/original/2I26_CDR3_88_93_full_antigen.pdb
+cartoon
+color /N cornflower blue
+color /L orange
+select /N & /L around 5
+style sel stick
+view
+save interface_view.png width 1600 height 1200
